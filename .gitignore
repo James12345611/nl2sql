@@ -21,6 +21,8 @@ Thumbs.db
 # Training artifacts and datasets
 data/raw/
 data/processed/
+data/processed_en/
+data/processed_schema_lite/
 data/runs/
 data/figures/
 

@@ -97,3 +97,8 @@ python scripts/plot_metrics.py `
 
 - `evaluate_bird_like.py` 支持按 `difficulty` 分组统计指标。
 - 如果后续补齐 Mini-Dev 完整数据库文件，可扩展对接 BIRD 官方 EX/R-VES/Soft-F1 评测脚本。
+
+## 最新实验记录
+
+- 轻量版 Schema 注入训练与评测总结（2026-03-31）：
+  - `docs/schema_lite_training_report_20260331.md`
