@@ -1,0 +1,9 @@
+name: nl2sql-bird
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - sqlite
+  - pip:
+      - -r requirements.txt

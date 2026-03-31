@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Training artifacts and datasets
+data/raw/
+data/processed/
+data/runs/
+data/figures/
+
+# Logs and cache
+*.log
+.pytest_cache/
+.mypy_cache/
